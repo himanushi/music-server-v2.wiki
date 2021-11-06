@@ -4,6 +4,6 @@
 ```mermaid
 erDiagram
     Artist ||--o{ ArtistHasAlbum : contains
-    ORDER ||--|{ LINE-ITEM : contains
+    ORDER ||--|{ LINE-ITEM : .
     CUSTOMER }|..|{ DELIVERY-ADDRESS : uses
 ```
