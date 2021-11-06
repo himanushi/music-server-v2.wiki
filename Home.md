@@ -11,6 +11,10 @@ erDiagram
     Artist ||--|{ AppleMusicArtist : has
     Album ||--|{ AppleMusicAlbum : has
     Track ||--|{ AppleMusicTrack : has
+
+    Artist ||--o{ Tag : has
+    Album ||--o{ Tag : has
+    Track ||--o{ Tag : has
 ```
 
 ## User
