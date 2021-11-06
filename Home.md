@@ -12,9 +12,4 @@ erDiagram
     User ||--o{ Session : has
     User ||--o{ Playlist : has
     Playlist }|--o{ Track :items
-
-    Favorite ||--|{ Artist : has
-    Favorite ||--|{ Album : has
-    Favorite ||--|{ Track : has
-    Favorite ||--|{ Playlist : has
 ```
