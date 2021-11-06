@@ -5,6 +5,9 @@
 ```mermaid
 erDiagram
     Artist }|--o{ Album : has
+    Artist {
+        string name
+    }
     Album }|--|{ Track : has
     Artist }|--o{ Track : has
     
@@ -16,9 +19,6 @@ erDiagram
     Album ||--o{ Tag : has
     Track ||--o{ Tag : has
 
-    Artist {
-        string name
-    }
     Album {
         string upc
     }
