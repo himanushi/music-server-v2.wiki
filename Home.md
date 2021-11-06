@@ -7,8 +7,8 @@ erDiagram
     Album }|--|{ Track : has
     Artist }|--o{ Track : has
 
+    Playlist }|--o{ Track :items
+    User ||--o{ Playlist : has
     User ||--|{ AllowedAction : role
     User ||--o{ Session : has
-    User ||--o{ Playlist : has
-    Playlist }|--o{ Track :items
 ```
