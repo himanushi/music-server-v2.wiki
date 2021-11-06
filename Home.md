@@ -3,9 +3,10 @@
 # Entity Relationship Diagrams
 ```mermaid
 erDiagram
-    Artist }|--|{ Album : has
+    Artist }|--o{ Album : has
     Album }|--|{ Track : has
+    Artist }|--o{ Track : has
 
     User ||--|{ AllowedAction : role
-    User ||--|{ Session : has
+    User ||--o{ Session : has
 ```
