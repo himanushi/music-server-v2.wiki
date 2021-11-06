@@ -16,7 +16,8 @@ erDiagram
 ## User
 ```mermaid
 erDiagram
-    Artist }|--o{ Album : has
-    Album }|--|{ Track : has
-    Artist }|--o{ Track : has
+    User ||--|{ AllowedAction : role
+    User ||--o{ Session : has
+    User ||--o{ Favorite : has
+    User ||--O{ Playlist : has
 ```
