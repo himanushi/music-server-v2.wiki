@@ -1,9 +1,9 @@
 [chrome プラグイン](https://chrome.google.com/webstore/detail/mermaid-diagrams/phfcghedmopjadpojhmmaffjmfiakfil)を追加して以下の図を表示
 
-# models
+# Entity Relationship Diagrams
 ```mermaid
 erDiagram
-    CUSTOMER ||--o{ ORDER : places
+    Artist ||--o{ ArtistHasAlbum
     ORDER ||--|{ LINE-ITEM : contains
     CUSTOMER }|..|{ DELIVERY-ADDRESS : uses
 ```
