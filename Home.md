@@ -17,10 +17,10 @@ erDiagram
     Track ||--o{ Tag : has
 
     Artist {
-        uniq name
+        string name
     }
     Album {
-        uniq upc
+        string upc
     }
 ```
 
