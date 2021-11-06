@@ -7,4 +7,5 @@ erDiagram
     Album }|--|{ Track : has
 
     User ||--|{ AllowedAction : role
+    User ||--|{ Session : has
 ```
