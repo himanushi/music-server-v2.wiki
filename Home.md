@@ -19,5 +19,6 @@ erDiagram
     User ||--|{ AllowedAction : role
     User ||--o{ Session : has
     User ||--o{ Favorite : has
-    User ||--O{ Playlist : has
+    User ||--o{ Playlist : has
+    Playlist ||--o{ Track : items
 ```
