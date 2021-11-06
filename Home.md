@@ -6,5 +6,5 @@ erDiagram
     Artist }|--|{ Album : has
     Album }|--|{ Track : has
 
-    User ||--|| Role : role
+    User ||--|{ AllowedAction : role
 ```
