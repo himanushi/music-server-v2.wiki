@@ -7,6 +7,8 @@ erDiagram
     Artist }|--o{ Album : has
     Album }|--|{ Track : has
     Artist }|--o{ Track : has
+    
+    Album ||--|{ AppleMusicAlbum : has
 ```
 
 ## User
