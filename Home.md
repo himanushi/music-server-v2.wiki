@@ -12,7 +12,4 @@ erDiagram
 ## User
 ```mermaid
     User ||--o{ Favorite : has
-    User ||--|{ AllowedAction : role
-    User ||--o{ Session : has
-    User ||--o{ Playlist : has
 ```
