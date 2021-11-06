@@ -3,7 +3,6 @@
 # Entity Relationship Diagrams
 ```mermaid
 erDiagram
-    Artist ||--o{ ArtistHasAlbum : contains
-    ORDER ||--|{ LINE-ITEM : .
-    CUSTOMER }|..|{ DELIVERY-ADDRESS : uses
+    Artist }o--o{ Album : ArtistHasAlbum
+    Album }o--o{ Track : AlbumHasTrack
 ```
