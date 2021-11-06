@@ -15,6 +15,13 @@ erDiagram
     Artist ||--o{ Tag : has
     Album ||--o{ Tag : has
     Track ||--o{ Tag : has
+
+    Artist {
+        uniq name
+    }
+    Album {
+        uniq upc
+    }
 ```
 
 ## User
