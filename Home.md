@@ -10,9 +10,8 @@ erDiagram
     
     Artist ||--|{ AppleMusicArtist : has
     Album ||--|{ AppleMusicAlbum : has
+    Album ||--|{ AppleMusicTrack : has
     Track ||--|{ AppleMusicTrack : has
-
-    AppleMusicAlbum ||--|{ AppleMusicTrack : has
 
     Artist ||--o{ Tag : has
     Album ||--o{ Tag : has
